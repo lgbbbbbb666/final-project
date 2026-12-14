@@ -1,0 +1,16 @@
+# The pretrained checkpoint is 613 MB, above GitHub's 100 MB per-file limit.
+# Put the course-issued openclip.npz back in the project root after cloning.
+openclip.npz
+
+# 24 MB of original records; not needed to run or check.
+data.csv
+
+# Python and editor scratch
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+
+# Local search output from test.py --output
+results/
